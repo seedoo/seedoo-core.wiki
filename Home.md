@@ -5,7 +5,7 @@ Attraverso questa wiki puoi impare a sviluppare sulla piattaforma Seedoo, leggi 
 
 * [Getting Started](https://github.com/seedoo/seedoo/wiki/Getting-Started)
 * [Build from source code](https://github.com/seedoo/seedoo/wiki/Build-from-source-code)
-* Bug Tracker
+* [Bug Tracker](https://github.com/seedoo/seedoo/issues)
 * FAQ
 
 ## Cos'è Seedoo?
