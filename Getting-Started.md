@@ -1,5 +1,3 @@
-# Installazione
-
 Per il funzionamento dell'applicazione è necessario un ambiente GNU/Linux con database PostgreSQL.
 La seguente procedura è basata sulla distribuzione GNU/Linux Ubuntu Server 16.04 amd64.
 
