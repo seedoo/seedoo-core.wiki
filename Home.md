@@ -3,7 +3,7 @@
 ## Benvenuto nella wiki del progetto Seedoo.
 Attraverso questa wiki puoi impare a sviluppare sulla piattaforma Seedoo, leggi le varie sezioni tematiche in continuo aggiornamento o visita il sito ufficile http://www.seedoo.it per maggiori informazioni.
 
-* Getting Started
+* [Getting Starter](https://github.com/seedoo/seedoo/wiki/Getting-Started)
 * Build from source code
 * Bug Tracker
 * FAQ
