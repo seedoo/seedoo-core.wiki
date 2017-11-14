@@ -4,7 +4,7 @@
 Attraverso questa wiki puoi impare a sviluppare sulla piattaforma Seedoo, leggi le varie sezioni tematiche in continuo aggiornamento o visita il sito ufficile http://www.seedoo.it per maggiori informazioni.
 
 * [Come Iniziare](https://github.com/seedoo/seedoo/wiki/Come-Iniziare)
-* [Inizia a Sviluppare](https://github.com/seedoo/seedoo/wiki/Sviluppo-Seedoo)
+* [Inizia a Sviluppare](https://github.com/seedoo/seedoo/wiki/Inizia-a-Sviluppare)
 * [Bug Tracker](https://github.com/seedoo/seedoo/issues)
 * FAQ
 
