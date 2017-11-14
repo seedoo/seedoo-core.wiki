@@ -31,7 +31,6 @@ git clone https://github.com/seedoo/seedoo.git
 Clonare i repository aggiuntivi necessari per il funzionamento di Seedoo:
 
 ```bash
-git clone https://github.com/seedoo/seedoo-attivita.git
 git clone https://github.com/seedoo/l10n-italy.git
 ```
 
@@ -81,7 +80,6 @@ In seguito, aprire le impostazioni progetto dal menu `File`-> `Settings` -> `Pro
 
 Aggiungere tramite il pulsante `Add Content Root` tutte le seguenti directory:
 
-- `seedoo-attivita`
 - `l10n-italy`
 - `ocb`
 
@@ -92,7 +90,6 @@ Per fare in modo che PyCharm riconosca correttamente il codice occorre seleziona
 Selezionando le diverse Content Root, impostare le seguenti cartelle come `Soruces`:
 
 - `seedoo`: solo la sotto-cartella `core`
-- `seedoo-attivita`: root directory
 - `l10n-italy`: root directory
 - `ocb`: root directory
 
@@ -113,7 +110,7 @@ Per avviare Seedoo all'interno di PyCharm occorre creare una nuova configurazion
 Impostare come `Script parameters` i seguenti parametri:
 
 ```
---addons-path=ocb/openerp/addons,ocb/addons,seedoo/core,seedoo-attivita,l10n-italy
+--addons-path=ocb/openerp/addons,ocb/addons,seedoo/core,l10n-italy
 --xmlrpc-port=8069
 --db_host=127.0.0.1
 --db_port=5432
@@ -128,7 +125,6 @@ Se sono presenti repository aggiuntivi occorre aggiungere le relative directory 
 Al termine delle operaizoni all'interno della directory `~/git/seedoo` si troveranno le seguenti cartelle:
 
 - `seedoo`: Repository principale
-- `seedoo-attivita`: Modulo aggiuntivo
 - `l10n-italy`: Modulo aggiuntivo
 - `ocb`: Odoo versione Community
 - `venv`: Python Virtualenv
