@@ -1,5 +1,3 @@
-# Ambiente di sviluppo
-
 Questa guida ha lo scopo di illustrare gli step necessari per configurare un ambiente completo per lo sviluppo di Seedoo.
 
 Dopo aver installato le dipendenze di sistema indicate nella guida di installazione, occorre eseguire i passi descritti nei paragrafi seguenti.
