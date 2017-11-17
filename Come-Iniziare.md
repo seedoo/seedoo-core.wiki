@@ -3,10 +3,10 @@ La seguente procedura è basata sulla distribuzione GNU/Linux Ubuntu 16.04 amd64
 
 ## Installazione dipendenze di sistema
 
-Installare da utente root i seguenti pacchetti:
+Installare i seguenti pacchetti:
 
 ```bash
-apt-get install wkhtmltopdf node-less inkscape pandoc texlive-fonts-recommended \
+sudo apt-get install wkhtmltopdf node-less inkscape pandoc texlive-fonts-recommended \
     build-essential automake autoconf libtool pkg-config python-dev python-virtualenv \
     python-pip python-setuptools libjpeg-dev libgif-dev libpng12-dev libpq-dev libxml2-dev \
     libxslt1-dev libldap2-dev libssl-dev libfreetype6-dev libwebp-dev libdotconf-dev \
