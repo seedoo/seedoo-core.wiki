@@ -48,6 +48,13 @@ virtualenv venv
 ./venv/bin/pip install --no-binary :all: -r seedoo-core/requirements.txt
 ```
 
+## Creazione cartella dati
+
+Creare la cartella per il salvataggio dei dati
+
+```bash
+mkdir ~/seedoo/data
+```
 ## Creazione utente database PostgreSQL
 
 Creare un utente PostegreSQL dedicato per Seedoo con i diritti per la creazione di database. 
@@ -90,16 +97,23 @@ Completata la creazione del database il sistema accederà automaticamente con l'
 Accedere al backend con l'utenza admin e procedere con la ricerca dei moduli Seedoo in Configurazione > Moduli in locale.
 Procedere l'istallazione dei moduli core nel seguente ordine:
 
-* Seedoo Gestione Documentale
-* Seedoo Protocollo
-* Seedoo Protocollo Dematerializzazione 
+- Seedoo Gestione Documentale
+- Seedoo Protocollo
+- Seedoo Protocollo Dematerializzazione 
 
 Cliccare "Salva" nel modulo di configurazione delle cartelle e compilare il form di configurazione Seedoo proposto post installazione indicando i dati della propria PA.
+
+## Configurazione percorso salvataggio dati
+
+Configurare il percorso di salvataggio dei file generati. Andare in **Configurazione** > **Utenti** -> **Utenti**, cliccare su `Administrator` e poi sul pulsante **Modifica**. Nella sezione **Usabilità** abilitare **Funzionalità tecniche** e ciccare su **Salva**.
+Effettuare il logout e rientrare con le credenziali precedentemente inserite.
+Andare in **Configurazione** -> **Funzioni Tecniche** -> **Parametri** -> **Parametri di sistema**. Cliccare nella voce `ir_attachment.location`, sul pulsante **Modifica** ed inserire nel campo **Valore** il percorso di salvataggio dei dati, preceduto da `file://`.
+Per esempio, supponendo che l'utente di sistema si chiami `mario`, inserire il percorso `file:///home/mario/seedoo/data` (cartella creta in precedenza) prestando attenzione al **triplo slash** all'inizio.
 
 In sistema è correttamente installato.
 
 Per accedere:
 
-* Indirizzo:`http://<address>:8069`
-* Username: `admin`
-* Password: `<la_tua_password>`
+- Indirizzo:`http://<address>:8069`
+- Username: `admin`
+- Password: `<la_tua_password>`
