@@ -29,10 +29,11 @@ cd ~/seedoo
 git clone https://github.com/seedoo/l10n-italy.git
 ```
 
-Seedoo è un'applicazione basata su Odoo. Occorre quindi clonare il repository relativo alla versione di Odoo sviluppata dalla Community, branch 8.0. Successivamente effettuare il checkout del repository al commit di riferimento
+Seedoo è un'applicazione basata su Odoo. Occorre quindi clonare il repository aggiuntivi relativo alla versione di Odoo sviluppata dalla Community, branch 8.0. Successivamente effettuare il checkout del repository al commit di riferimento
 
 ```bash
 cd ~/seedoo
+git clone -b 8.0 https://github.com/oca/web.git
 git clone -b 8.0 https://github.com/oca/ocb.git
 cd ocb
 git checkout af121950dd8be3bc891e7ae783ce387189164748
