@@ -109,6 +109,7 @@ Configurare il percorso di salvataggio dei file generati. Andare in **Configuraz
 Effettuare il logout e rientrare con le credenziali precedentemente inserite.
 Andare in **Configurazione** -> **Funzioni Tecniche** -> **Parametri** -> **Parametri di sistema**. Cliccare nella voce `ir_attachment.location`, sul pulsante **Modifica** ed inserire nel campo **Valore** il percorso di salvataggio dei dati, preceduto da `file://`.
 Per esempio, supponendo che l'utente di sistema si chiami `mario`, inserire il percorso `file:///home/mario/seedoo/data` (cartella creta in precedenza) prestando attenzione al **triplo slash** all'inizio.
+Al termine cliccare su **Salva**.
 
 In sistema è correttamente installato.
 
