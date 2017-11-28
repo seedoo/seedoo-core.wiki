@@ -88,13 +88,13 @@ Completata la creazione del database il sistema accederà automaticamente con l'
 ## Installazione Moduli Seedoo
 
 Accedere al backend con l'utenza admin e procedere con la ricerca dei moduli Seedoo in Configurazione > Moduli in locale.
-Procedere l'istallazione dei moduli core:
+Procedere l'istallazione dei moduli core nel seguente ordine:
 
 * Seedoo Gestione Documentale
 * Seedoo Protocollo
 * Seedoo Protocollo Dematerializzazione 
 
-Compilare il form di configurazione Seedoo proposto post installazione indicando i dati della propria PA.
+Cliccare "Salva" nel modulo di configurazione delle cartelle e compilare il form di configurazione Seedoo proposto post installazione indicando i dati della propria PA.
 
 In sistema è correttamente installato.
 
