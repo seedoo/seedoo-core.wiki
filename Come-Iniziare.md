@@ -22,14 +22,14 @@ mkdir -p ~/seedoo
 cd ~/seedoo
 git clone https://github.com/seedoo/seedoo-core.git 
 ```
-Clonare i repository aggiuntivi necessari per il funzionamento di Seedoo:
+Clonare il repository l10n-italy necessario per il funzionamento della PEC in Seedoo:
 
 ```bash
 cd ~/seedoo
 git clone https://github.com/seedoo/l10n-italy.git
 ```
 
-Seedoo è un'applicazione basata su Odoo. Occorre quindi clonare il repository aggiuntivi relativo alla versione di Odoo sviluppata dalla Community, branch 8.0. Successivamente effettuare il checkout del repository al commit di riferimento
+Seedoo è un'applicazione basata su [odoo](https://www.odoo.com/it_IT/). Occorre quindi clonare i repository aggiuntivi relativi alla versione di Odoo (branch 8.0). Successivamente effettuare il checkout del repository al commit di riferimento
 
 ```bash
 cd ~/seedoo
