@@ -52,7 +52,7 @@ Per avviare Seedoo all'interno di PyCharm occorre creare una nuova configurazion
 Impostare come `Script parameters` i seguenti parametri:
 
 ```
---addons-path=ocb/openerp/addons,ocb/addons,seedoo-core,l10n-italy
+--addons-path=ocb/openerp/addons,ocb/addons,web,seedoo-core,l10n-italy
 --xmlrpc-port=8069
 --db_host=127.0.0.1
 --db_port=5432
