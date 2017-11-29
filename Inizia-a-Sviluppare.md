@@ -6,25 +6,33 @@ Dopo aver installato le dipendenze di sistema indicate nella guida di installazi
 
 ### Cartella principale
 
-Dopo aver avviato PyCharm, selezionare il comando **Open** ed aprire la cartella `~/git/seedoo/seedoo`.
+Dopo aver avviato PyCharm, selezionare il comando **Open** ed aprire la cartella `~/git/seedoo/seedoo-core`.
+
+### Configurazione virtualenv
+
+Dal menu `File` -> `Settings` -> `Project` -> `Project Interpreter` assicurarsi che il progetto stia utilizzando il virtualenv creato nella fase precedente.
+
+Nel caso non dovesse essere presente nell'elenco clicclare nel menù a destra della casella di scelta dell'interprete e selezionare `Add Local`. Nella finestra che appare selezionare il file `~/seedoo/venv/bin/python` e cliccare su OK.
 
 ### Aggiunta Document Root
 
-In seguito, aprire le impostazioni progetto dal menu `File`-> `Settings` -> `Project` -> `Project Structure`.
+In seguito, aprire le impostazioni progetto dal menu `File` -> `Settings` -> `Project` -> `Project Structure`.
 
 Aggiungere tramite il pulsante `Add Content Root` tutte le seguenti directory:
 
 - `l10n-italy`
+- `web`
 - `ocb`
 
 ### Impostazione cartelle sorgenti
 
 Per fare in modo che PyCharm riconosca correttamente il codice occorre selezionare le directory da considerare come sorgenti.
 
-Selezionando le diverse Content Root, impostare le seguenti cartelle come `Soruces`:
+Selezionando le diverse Content Root, impostare le seguenti cartelle come `Sources`:
 
 - `seedoo-core`: root directory
 - `l10n-italy`: root directory
+- `web`: root directory
 - `ocb`: root directory
 
 Occorre inoltre impostare come `Sources` le root directory di ogni repository aggiuntivo.
@@ -60,6 +68,5 @@ Al termine delle operaizoni all'interno della directory `~/git/seedoo` si trover
 
 - `seedoo-core`: Repository principale
 - `l10n-italy`: Modulo aggiuntivo
+- `web`: Odoo versione Community
 - `ocb`: Odoo versione Community
-- `venv`: Python Virtualenv
-
