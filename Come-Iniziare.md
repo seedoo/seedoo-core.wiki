@@ -102,7 +102,7 @@ Procedere l'istallazione dei moduli core nel seguente ordine:
 - Seedoo Protocollo
 - Seedoo Protocollo Dematerializzazione 
 
-Cliccare "Salva" nel modulo di configurazione delle cartelle e compilare il form di configurazione Seedoo proposto post installazione indicando i dati della propria PA.
+Cliccare "Salva" nel modulo di configurazione delle cartelle e compilare il form di configurazione Seedoo proposto post installazione indicando i dati della propria organizzazione.
 
 ## Configurazione percorso salvataggio dati
 
