@@ -22,6 +22,7 @@ mkdir -p ~/seedoo
 cd ~/seedoo
 git clone https://github.com/seedoo/seedoo-core.git 
 ```
+
 Clonare il repository l10n-italy necessario per il funzionamento della PEC in Seedoo:
 
 ```bash
@@ -29,15 +30,25 @@ cd ~/seedoo
 git clone https://github.com/seedoo/l10n-italy.git
 ```
 
-Seedoo è un'applicazione basata sul framework [Odoo](https://www.odoo.com/it_IT/). Occorre quindi clonare i repository aggiuntivi relativi alla versione di Odoo (branch 8.0). Successivamente effettuare il checkout del repository al commit di riferimento
+Seedoo è un'applicazione basata sul framework [Odoo](https://www.odoo.com/it_IT/).
+Occorre quindi clonare i repository aggiuntivi relativi alla versione di Odoo (branch 8.0). Successivamente effettuare il checkout del repository al commit di riferimento
 
 ```bash
 cd ~/seedoo
-git clone -b 8.0 https://github.com/oca/web.git
 git clone -b 8.0 https://github.com/oca/ocb.git
 cd ocb
 git checkout af121950dd8be3bc891e7ae783ce387189164748
 ```
+
+Clonare il repositore `web` della OCA contenente alcune funzionalità per l'interfaccia di Seedoo ed effettuare il checkout al commit corretto.
+
+```bash
+cd ~/seedoo
+git clone -b 8.0 https://github.com/oca/web.git
+cd web
+git checkout febda03e7db7ed6d4b8c3cd078e943b279720ae6
+```
+
 ## Creazione Python virtualenv
 
 Seedoo è scritto in python e richiede una serie di librerie dedicate. Creare un virtualenv python ed installare le dipendenze necessarie:
@@ -56,6 +67,7 @@ Creare la cartella per il salvataggio dei dati
 ```bash
 mkdir ~/seedoo/data
 ```
+
 ## Creazione utente database PostgreSQL
 
 Creare un utente PostegreSQL dedicato per Seedoo con i diritti per la creazione di database. 
@@ -78,6 +90,7 @@ Avviare Odoo usando lo script run.sh :
 cd ~/seedoo
 bash seedoo-core/run.sh
 ```
+
 Una volta avviato Odoo collegarsi via browser al backend tramite l'indirizzo `http://<address>:8069`, dove **address** è l'indirizzo della macchina.
 
 ## Creazione Database Odoo
