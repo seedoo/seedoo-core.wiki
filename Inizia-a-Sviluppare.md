@@ -66,7 +66,7 @@ Se sono presenti repository aggiuntivi occorre aggiungere le relative directory 
 
 Al termine delle operaizoni all'interno della directory `~/git/seedoo` si troveranno le seguenti cartelle:
 
-- `seedoo-core`: Repository principale
-- `l10n-italy`: Modulo aggiuntivo
-- `web`: Odoo versione Community
+- `seedoo-core`: Core Modules Seedoo
+- `l10n-italy`: Odoo italy addons 
+- `web`: Odoo web addons modules 
 - `ocb`: Odoo versione Community
