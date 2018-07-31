@@ -52,7 +52,7 @@ Clonare il repository `web` della OCA contenente alcune funzionalità per l'inte
 cd ~/seedoo
 git clone -b 8.0 https://github.com/oca/web.git
 cd web
-git checkout febda03e7db7ed6d4b8c3cd078e943b279720ae6
+git checkout 75538033a477a7be04a8c1c068530b025d52dbf7
 ```
 
 ## Creazione Python virtualenv
