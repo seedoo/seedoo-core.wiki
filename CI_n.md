@@ -27,13 +27,13 @@ Clonare il repository l10n-italy necessario per il funzionamento della PEC in Se
 
 ```bash
 cd ~/seedoo
-git clone https://github.com/seedoo/l10n-italy.git
+git clone -b 8.0 https://github.com/seedoo/l10n-italy.git
 ```
 Clonare il repository server-tools necessario per la gestione della e-mail in Seedoo:
 
 ```bash
 cd ~/seedoo
-git clone https://github.com/seedoo/server-tools.git
+git clone -b 8.0 https://github.com/flosslab/server-tools.git
 ```
 
 Seedoo è un'applicazione basata sul framework [Odoo](https://www.odoo.com/it_IT/).
