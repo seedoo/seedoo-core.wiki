@@ -23,7 +23,7 @@ cd ~/seedoo
 git clone https://github.com/seedoo/seedoo-core.git 
 ```
 
-Clonare il repository l10n-italy necessario per il funzionamento della PEC in Seedoo:
+Clonare il repository [l10n-italy](https://github.com/seedoo/l10n-italy) necessario per il funzionamento della PEC in Seedoo:
 
 ```bash
 cd ~/seedoo
