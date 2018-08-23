@@ -15,7 +15,7 @@ sudo apt-get install wkhtmltopdf node-less inkscape pandoc texlive-fonts-recomme
 ```
 ## Download del codice
 
-Creare una cartella e clonare il repository Seedoo Core
+Creare una cartella e clonare il repository [seedoo-core](https://github.com/seedoo/seedoo-core)
 
 ```bash
 mkdir -p ~/seedoo
@@ -23,20 +23,20 @@ cd ~/seedoo
 git clone https://github.com/seedoo/seedoo-core.git 
 ```
 
-Clonare il repository [l10n-italy](https://github.com/seedoo/l10n-italy) necessario per il funzionamento della PEC in Seedoo:
+Clonare il repository [l10n-italy](https://github.com/seedoo/l10n-italy) necessario per il funzionamento della Posta Elettronica Certificata (PEC) in Seedoo:
 
 ```bash
 cd ~/seedoo
 git clone -b 8.0 https://github.com/seedoo/l10n-italy.git
 ```
-Clonare il repository [server-tools](https://github.com/flosslab/server-tools) necessario per la gestione della e-mail in Seedoo:
+Clonare il repository [server-tools](https://github.com/flosslab/server-tools) necessario per la gestione della Posta Elettronica Ordinaria (PEO) in Seedoo:
 
 ```bash
 cd ~/seedoo
 git clone -b 8.0 https://github.com/flosslab/server-tools.git
 ```
 
-Seedoo è un'applicazione basata sul framework [Odoo](https://www.odoo.com/it_IT/) Community Edition V.8.
+Seedoo è un'applicazione basata sul framework [Odoo](https://www.odoo.com/it_IT/) 8.0 (Edizione Community).
 Occorre quindi clonare il repository [Odoo Community Backports](https://github.com/oca/ocb) (branch 8.0) della [Odoo Community Association](https://odoo-community.org/). Successivamente effettuare il checkout del repository al commit di riferimento.
 
 ```bash
@@ -46,7 +46,7 @@ cd ocb
 git checkout 23f3894f5aa98a062a3361f740e994247b9886d1
 ```
 
-Clonare il repository `web` della OCA contenente alcune funzionalità per l'interfaccia di Seedoo ed effettuare il checkout al commit corretto.
+Clonare il repository [web](https://github.com/oca/web.git) contenente alcune moduli indispensabili per il funzionamento di Seedoo ed effettuare il checkout al commit corretto.
 
 ```bash
 cd ~/seedoo
