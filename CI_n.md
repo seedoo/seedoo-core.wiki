@@ -123,6 +123,7 @@ Procedere l'istallazione dei moduli core nel seguente ordine:
 
 Cliccare "Salva" nel modulo di configurazione delle cartelle e compilare il form di configurazione Seedoo proposto post installazione indicando i dati della propria organizzazione.
 
+In sistema è correttamente installato.
 Per accedere:
 
 - Indirizzo:`http://<address>:8069`
