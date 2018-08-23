@@ -66,9 +66,9 @@ virtualenv venv
 ./venv/bin/pip install --no-binary :all: -r seedoo-core/requirements.txt
 ```
 
-## Creazione cartella dati
+## Creazione cartella file
 
-Creare la cartella per il salvataggio dei dati
+Creare la cartella per il salvataggio dei file binari
 
 ```bash
 mkdir ~/seedoo/data
