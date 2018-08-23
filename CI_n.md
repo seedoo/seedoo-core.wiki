@@ -123,16 +123,6 @@ Procedere l'istallazione dei moduli core nel seguente ordine:
 
 Cliccare "Salva" nel modulo di configurazione delle cartelle e compilare il form di configurazione Seedoo proposto post installazione indicando i dati della propria organizzazione.
 
-## Configurazione percorso salvataggio dati
-
-Configurare il percorso di salvataggio dei file generati. Andare in **Configurazione** > **Utenti** -> **Utenti**, cliccare su `Administrator` e poi sul pulsante **Modifica**. Nella sezione **Usabilità** abilitare **Funzionalità tecniche** e ciccare su **Salva**.
-Effettuare il logout e rientrare con le credenziali precedentemente inserite.
-Andare in **Configurazione** -> **Funzioni Tecniche** -> **Parametri** -> **Parametri di sistema**. Cliccare nella voce `ir_attachment.location`, sul pulsante **Modifica** ed inserire nel campo **Valore** il percorso di salvataggio dei dati, preceduto da `file://`.
-Per esempio, supponendo che l'utente di sistema si chiami `mario`, inserire il percorso `file:///home/mario/seedoo/data` (cartella creta in precedenza) prestando attenzione al **triplo slash** all'inizio.
-Al termine cliccare su **Salva**.
-
-In sistema è correttamente installato.
-
 Per accedere:
 
 - Indirizzo:`http://<address>:8069`
