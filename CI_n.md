@@ -29,15 +29,15 @@ Clonare il repository [l10n-italy](https://github.com/seedoo/l10n-italy) necessa
 cd ~/seedoo
 git clone -b 8.0 https://github.com/seedoo/l10n-italy.git
 ```
-Clonare il repository server-tools necessario per la gestione della e-mail in Seedoo:
+Clonare il repository [server-tools](https://github.com/flosslab/server-tools) necessario per la gestione della e-mail in Seedoo:
 
 ```bash
 cd ~/seedoo
 git clone -b 8.0 https://github.com/flosslab/server-tools.git
 ```
 
-Seedoo è un'applicazione basata sul framework [Odoo](https://www.odoo.com/it_IT/).
-Occorre quindi clonare i repository aggiuntivi relativi alla versione di Odoo (branch 8.0). Successivamente effettuare il checkout del repository al commit di riferimento
+Seedoo è un'applicazione basata sul framework [Odoo]((https://www.odoo.com/it_IT/)) Community Edition V.8.
+Occorre quindi clonare il repository della versione Odoo relativi. Successivamente effettuare il checkout del repository al commit di riferimento
 
 ```bash
 cd ~/seedoo
