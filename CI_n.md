@@ -36,7 +36,7 @@ cd ~/seedoo
 git clone -b 8.0 https://github.com/flosslab/server-tools.git
 ```
 
-Seedoo è un'applicazione basata sul framework [Odoo]((https://www.odoo.com/it_IT/)) Community Edition V.8.
+Seedoo è un'applicazione basata sul framework [Odoo](https://www.odoo.com/it_IT/) Community Edition V.8.
 Occorre quindi clonare il repository della versione Odoo relativi. Successivamente effettuare il checkout del repository al commit di riferimento
 
 ```bash
