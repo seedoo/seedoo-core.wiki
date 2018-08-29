@@ -44,7 +44,7 @@
 * `Nome utente`: inserire il nome utente dell'account
 * `Password`: inserire la password dell'account
 2. Testare la connessione tramite l’apposito pulsante e salvare
-3. Aggiungere, sempre tramite il form del Server in ingresso, nella scheda * `Utenti account Shared Mail`, gli utenti a cui abilitare l'utilizzo dell'account e-mail
+3. Aggiungere, nel tab * `Utenti account Shared Mail` del Server in ingresso, gli utenti da abilitare all'utilizzo dell'account e-mail
 
 #### Configurazione Server in uscita
 1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in uscita**_ inserendo i seguenti campi:
@@ -76,7 +76,7 @@
 * `Nome utente`: inserire il nome utente dell'account
 * `Password`: inserire la password dell'account
 2. Testare la connessione tramite l’apposito pulsante e salvare
-3. Aggiungere, sempre tramite il form del Server in ingresso, nella scheda * `Utenti account Shared Mail`, gli utenti a cui abilitare l'utilizzo dell'account PEC
+3. Aggiungere, nel tab * `Utenti account PEC` del Server in ingresso, gli utenti da abilitare all'utilizzo dell'account PEC
 
 #### Configurare il Server in uscita
 1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in ingresso**_ inserendo i seguenti campi:
