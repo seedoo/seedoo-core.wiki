@@ -17,7 +17,7 @@
 * `Utente collegato`: selezionare l’utente creato al punto precedente
 * `Dipartimento`: selezionare l’ufficio creato in precedenza
 
-## Abilitazione dipendenti nel Registro di protocollo
+## Abilitazione dipendenti nel Registro di Protocollo
 1. Accedere alla AOO tramite il menu _**Protocollo->Configurazione->AOO**_
 2. Accedere al Registro ufficiale associato alla AOO
 3. Aggiungere il dipendente creato fra i `Dipendenti abilitati` al Registro
@@ -25,7 +25,7 @@
 ## Configurazione titolario
 1. Creare le voci di titolario tramite il menu _**Protocollo->Configurazione->Titolario**_
 
-## Configurazione fascicoli
+## Creazione fascicoli
 1. Creare i fascicoli tramite il menu _**Gestione Documentale->Tutti i fascicoli**_
 2. Compilare i campi richiesti, specificando in particolare la voce di titolario, fra quelle create in precedenza
 ## Configurazione account E-mail
