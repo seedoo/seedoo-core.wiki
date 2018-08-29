@@ -26,6 +26,7 @@
 1. Creare le voci di titolario tramite il menu _**Protocollo->Configurazione->Titolario**_, inserendo i seguenti campi:
 * `Tipologia`: selezionare una fra le tipologie disponibili
 * `Nome`: inserire il nome della voce di titolario
+* `Padre`: utilizzare questo campo per definire la struttura ad albero del titolario
 
 ## Creazione fascicoli
 1. Creare i fascicoli tramite il menu _**Gestione Documentale->Tutti i fascicoli**_
