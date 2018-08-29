@@ -14,7 +14,7 @@
 1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in uscita**_ inserendo i campi richiesti, e compilando in particolare i seguenti campi:
 * `Account Shared Mail`: spuntare questa opzione
 * `Shared Mail Server in ingresso`: selezionare il Server in ingresso creato al punto precedente
-2. Prova la connessione con l’apposito pulsante e Salvare
+2. Provare la connessione con l’apposito pulsante e Salvare
 
 ## Configurazione account PEC
 ### Configurare l’alias per il server PEC
@@ -62,4 +62,4 @@
 
 ## Configurazione fascicoli
 1. Creare i fascicoli tramite il menu _**Gestione Documentale->Tutti i fascicoli**_
-2. Compilare i campi richiesti e in particolare associare il fascicolo alla voce di titolario, creata in precedenza
+2. Compilare i campi richiesti, specificando in particolare la voce di titolario, fra quelle create in precedenza
