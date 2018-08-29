@@ -12,8 +12,9 @@
 * `Assegnabile in Protocollazione`: spuntare questa opzione
 
 ## Configurazione dipendenti
-1. Creare i dipendenti tramite il menu _**Protocollo->Configurazione->Dipendenti**_, inserendo i campi richiesti, e compilando in particolare:
-* `Utente collegato`: selezionare l’utente creato al punto precedente
+1. Creare i dipendenti tramite il menu _**Protocollo->Configurazione->Dipendenti**_, inserendo i campi seguenti:
+* `Nome`: inserire nome e cognome del dipendente
+* `Utente collegato`: associare al dipendente, l’utenza corrispondente creata in precedenza
 * `Dipartimento`: selezionare l’ufficio creato in precedenza
 
 ## Abilitazione dipendenti nel Registro di Protocollo
