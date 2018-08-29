@@ -1,3 +1,33 @@
+## Configurazione utenti
+1. Creare gli utenti tramite il menu _**Protocollo->Configurazione->Utente**_, compilando i seguenti valori:
+* `Nome dell’utente`
+* `Indirizzo di posta elettronica`
+* `Autorizzazioni accesso->Seedoo`: indicare un profilo utente fra quelli disponibili (ad es. _Assegnatario - Protocollatore PLUS_)
+* `Account PEC`: selezionare l’account PEC creato in precedenza, per abilitare l'utente all'utilizzo di tale account
+* `Account Email`: selezionare l’account e-mail creato in precedenza, per abilitare l'utente all'utilizzo di tale account
+2. Impostare la password dell’utente tramite il menu contestuale _**Altro->Cambia Password**_ nel form di creazione dell’utente
+
+## Configurazione uffici
+1. Creare gli uffici tramite il menu _**Protocollo->Configurazione->Uffici**_, compilando i campi richiesti, ed in particolare specificando:
+* `AOO di appartenenza dell’Ufficio`: selezionare l’AOO disponibile nel menu a tendina
+* `Assegnabile in Protocollazione`: spuntare questa opzione
+
+## Configurazione dipendenti
+1. Creare i dipendenti tramite il menu _**Protocollo->Configurazione->Dipendenti**_, inserendo i campi richiesti, e compilando in particolare:
+* `Utente collegato`: selezionare l’utente creato al punto precedente
+* `Dipartimento`: selezionare l’ufficio creato in precedenza
+
+## Abilitazione dipendenti nel Registro di protocollo
+1. Accedere alla AOO tramite il menu _**Protocollo->Configurazione->AOO**_
+2. Accedere al Registro ufficiale associato alla AOO
+3. Aggiungere il dipendente creato fra i `Dipendenti abilitati` al Registro
+
+## Configurazione titolario
+1. Creare le voci di titolario tramite il menu _**Protocollo->Configurazione->Titolario**_
+
+## Configurazione fascicoli
+1. Creare i fascicoli tramite il menu _**Gestione Documentale->Tutti i fascicoli**_
+2. Compilare i campi richiesti, specificando in particolare la voce di titolario, fra quelle create in precedenza
 ## Configurazione account E-mail
 #### Configurare l’alias per il server e-mail
 1. Creare un alias tramite il menu **_Protocollo->Configurazione->Email/PEC->Alias_**, con i seguenti valori:
@@ -57,34 +87,3 @@
 * `Nome utente`: inserire il nome utente dell'account
 * `Password`: inserire la password dell'account
 2. Provare la connessione con l’apposito pulsante e Salvare
-
-## Configurazione uffici
-1. Creare gli uffici tramite il menu _**Protocollo->Configurazione->Uffici**_, compilando i campi richiesti, ed in particolare specificando:
-* `AOO di appartenenza dell’Ufficio`: selezionare l’AOO disponibile nel menu a tendina
-* `Assegnabile in Protocollazione`: spuntare questa opzione
-
-## Configurazione utenti
-1. Creare gli utenti tramite il menu _**Protocollo->Configurazione->Utente**_, compilando i seguenti valori:
-* `Nome dell’utente`
-* `Indirizzo di posta elettronica`
-* `Autorizzazioni accesso->Seedoo`: indicare un profilo utente fra quelli disponibili (ad es. _Assegnatario - Protocollatore PLUS_)
-* `Account PEC`: selezionare l’account PEC creato in precedenza, per abilitare l'utente all'utilizzo di tale account
-* `Account Email`: selezionare l’account e-mail creato in precedenza, per abilitare l'utente all'utilizzo di tale account
-2. Impostare la password dell’utente tramite il menu contestuale _**Altro->Cambia Password**_ nel form di creazione dell’utente
-
-## Configurazione dipendenti
-1. Creare i dipendenti tramite il menu _**Protocollo->Configurazione->Dipendenti**_, inserendo i campi richiesti, e compilando in particolare:
-* `Utente collegato`: selezionare l’utente creato al punto precedente
-* `Dipartimento`: selezionare l’ufficio creato in precedenza
-
-## Abilitazione utenti al Registro di protocollo
-1. Accedere alla AOO tramite il menu _**Protocollo->Configurazione->AOO**_
-2. Accedere al Registro ufficiale associato alla AOO
-3. Aggiungere il dipendente creato fra i `Dipendenti abilitati` al Registro
-
-## Configurazione titolario
-1. Creare le voci di titolario tramite il menu _**Protocollo->Configurazione->Titolario**_
-
-## Configurazione fascicoli
-1. Creare i fascicoli tramite il menu _**Gestione Documentale->Tutti i fascicoli**_
-2. Compilare i campi richiesti, specificando in particolare la voce di titolario, fra quelle create in precedenza
