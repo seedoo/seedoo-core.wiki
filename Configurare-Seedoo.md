@@ -7,13 +7,25 @@
 * `ID Record Discussione`: "1";
 #### Configurare Server in Ingresso
 1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in ingresso**_  inserendo i campi richiesti, e compilando in particolare i seguenti campi:
+* `Nome`: ad es. _nomeutente@dominio_
+* `Tipo di Server`: selezionare "Server IMAP"
 * `Account Shared Mail`: spuntare questa opzione 
 * `Alias account Shared Mail`: selezionare l’alias creato al punto precedente
+* `Nome Server`: inserire il server imap
+* `Porta`: inserire la porta
+* `Nome utente`: inserire il nome utente dell'account
+* `Password`: inserire la password dell'account
 2. Testare la connessione tramite l’apposito pulsante e salvare
 #### Configurazione Server in uscita
-1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in uscita**_ inserendo i campi richiesti, e compilando in particolare i seguenti campi:
+1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in uscita**_ inserendo i seguenti campi:
+* `Descrizione`: ad es. _nomeutente@dominio_
 * `Account Shared Mail`: spuntare questa opzione
 * `Shared Mail Server in ingresso`: selezionare il Server in ingresso creato al punto precedente
+* `Server SMTP`: inserire il server SMTP
+* `Porta SMTP`: inserire il numero della porta SMTP
+* `Sicurezza connessione`: inserire il tipo di connessione
+* `Nome utente`: inserire il nome utente dell'account
+* `Password`: inserire la password dell'account
 2. Provare la connessione con l’apposito pulsante e Salvare
 
 ## Configurazione account PEC
@@ -24,13 +36,26 @@
 * `Contatta Alias Sicurezza`: “Partner Autenticati”;
 * `ID Record Discussione`: "1";
 #### Configurare il Server in Ingresso
-1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in ingresso**_ inserendo i campi richiesti, e compilando in particolare i seguenti campi:
+1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in ingresso**_ inserendo i seguenti campi:
+* `Nome`: ad es. _nomeutente@dominio_
+* `Tipo di Server`: selezionare "Server IMAP"
 * `Account PEC`: spuntare questa opzione
 * `Alias account PEC`: selezionare l’alias creato al punto precedente
+* `Nome Server`: inserire il server imap
+* `Porta`: inserire la porta
+* `Nome utente`: inserire il nome utente dell'account
+* `Password`: inserire la password dell'account
+2. Testare la connessione tramite l’apposito pulsante e salvare
 #### Configurare il Server in uscita
-1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in ingresso**_ inserendo i campi obbligatori, e compilando i seguenti campi:
+1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in ingresso**_ inserendo i seguenti campi:
+* `Descrizione`: ad es. _nomeutente@dominio_
 * `Account PEC`: spuntare questa opzione
 * `PEC Server in ingresso`: selezionare il Server in ingresso creato al punto precedente
+* `Server SMTP`: inserire il server SMTP
+* `Porta SMTP`: inserire il numero della porta SMTP
+* `Sicurezza connessione`: inserire il tipo di connessione
+* `Nome utente`: inserire il nome utente dell'account
+* `Password`: inserire la password dell'account
 2. Provare la connessione con l’apposito pulsante e Salvare
 
 ## Configurazione uffici
