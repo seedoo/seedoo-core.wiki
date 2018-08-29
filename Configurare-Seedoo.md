@@ -1,0 +1,65 @@
+## Configurazione account E-mail
+### Configurare l’alias per il server e-mail
+1. Creare un alias tramite il menu **_Protocollo->Configurazione->Email/PEC->Alias_**, con i seguenti valori:
+* `Nome dell'alias`: digitare il nome utente della casella e-mail senza il dominio (ad es. se si vuole configurare l’account _nomeutente@dominio_ inserire _nomeutente_)
+* `Modello con alias`: “Utenti”;
+* `Contatta Alias Sicurezza`: “Tutti”;
+* `ID Record Discussione`: "1";
+### Configurare Server in Ingresso
+1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in ingresso**_  inserendo i campi richiesti, e compilando in particolare i seguenti campi:
+* `Account Shared Mail`: spuntare questa opzione 
+* `Alias account Shared Mail`: selezionare l’alias creato al punto precedente
+2. Testare la connessione tramite l’apposito pulsante e salvare
+### Configurazione Server in uscita
+1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in uscita**_ inserendo i campi richiesti, e compilando in particolare i seguenti campi:
+* `Account Shared Mail`: spuntare questa opzione
+* `Shared Mail Server in ingresso`: selezionare il Server in ingresso creato al punto precedente
+2. Prova la connessione con l’apposito pulsante e Salvare
+
+## Configurazione account PEC
+### Configurare l’alias per il server PEC
+1. Creare un alias tramite il menu _**Protocollo->Configurazione->Email/PEC->Alias**_, con i seguenti valori:
+* `Nome dell'alias`: digitare il nome utente della casella PEC senza il dominio (ad es. se si vuole configurare l’account _nomeutente@dominio_ inserire _nomeutente_)
+* `Modello con alias`: “Utenti”;
+* `Contatta Alias Sicurezza`: “Partner Autenticati”;
+* `ID Record Discussione`: "1";
+### Configurare il Server in Ingresso
+1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in ingresso**_ inserendo i campi richiesti, e compilando in particolare i seguenti campi:
+* `Account PEC`: spuntare questa opzione
+* `Alias account PEC`: selezionare l’alias creato al punto precedente
+### Configurare il Server in uscita
+1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in ingresso**_ inserendo i campi obbligatori, e compilando i seguenti campi:
+* `Account PEC`: spuntare questa opzione
+* `PEC Server in ingresso`: selezionare il Server in ingresso creato al punto precedente
+2. Provare la connessione con l’apposito pulsante e Salvare
+
+## Configurazione uffici
+1. Creare gli uffici tramite il menu _**Protocollo->Configurazione->Uffici**_, compilando i campi richiesti, ed in particolare specificando:
+* `AOO di appartenenza dell’Ufficio`: selezionare l’AOO disponibile nel menu a tendina
+* `Assegnabile in Protocollazione`: spuntare questa opzione
+
+## Configurazione utenti
+1. Creare gli utenti tramite il menu _**Protocollo->Configurazione->Utente**_, compilando i seguenti valori:
+* `Nome dell’utente`
+* `Indirizzo di posta elettronica`
+* `Autorizzazioni accesso->Seedoo`: indicare un profilo utente fra quelli disponibili (ad es. _Assegnatario - Protocollatore PLUS_)
+* `Account PEC`: selezionare l’account PEC creato in precedenza
+* `Account Email`: selezionare l’account e-mail creato in precedenza
+2. Impostare la password dell’utente tramite il menu contestuale _**Altro->Cambia Password**_ nel form di creazione dell’utente
+
+## Configurazione dipendenti
+1. Creare i dipendenti tramite il menu _**Protocollo->Configurazione->Dipendenti**_, inserendo i campi richiesti, e compilando in particolare:
+* `Utente collegato`: selezionare l’utente creato al punto precedente
+* `Dipartimento`: selezionare l’ufficio creato in precedenza
+
+## Abilitazione utenti al Registro di protocollo
+1. Accedere alla AOO tramite il menu _**Protocollo->Configurazione->AOO**_
+2. Accedere al Registro ufficiale associato alla AOO
+3. Aggiungere il dipendente creato fra i `Dipendenti abilitati` al Registro
+
+## Configurazione titolario
+1. Creare le voci di titolario tramite il menu _**Protocollo->Configurazione->Titolario**_
+
+## Configurazione fascicoli
+1. Creare i fascicoli tramite il menu _**Gestione Documentale->Tutti i fascicoli**_
+2. Compilare i campi richiesti e in particolare associare il fascicolo alla voce di titolario, creata in precedenza
