@@ -20,7 +20,7 @@
 ## Abilitazione dipendenti nel Registro di Protocollo
 1. Accedere alla AOO tramite il menu _**Protocollo->Configurazione->AOO**_
 2. Accedere al Registro ufficiale associato alla AOO
-3. Aggiungere il dipendente creato fra i `Dipendenti abilitati` al Registro
+3. Aggiungere al Registro Ufficiale i dipendenti creati, tramite la tabella `Dipendenti abilitati`
 
 ## Configurazione titolario
 1. Creare le voci di titolario tramite il menu _**Protocollo->Configurazione->Titolario**_
