@@ -1,9 +1,9 @@
 ![](https://github.com/seedoo/seedoo/blob/8.0/doc/img/logo.png)
 
 ## Benvenuto nella wiki del progetto Seedoo.
-Attraverso questa wiki puoi impare a sviluppare sulla piattaforma Seedoo, leggi le varie sezioni tematiche in continuo aggiornamento o visita il sito ufficile http://www.seedoo.it per maggiori informazioni.
+Attraverso questa wiki puoi installare, configurare e contribuire allo sviluppo della piattaforma Seedoo, leggi le varie sezioni tematiche in continuo aggiornamento o visita il sito ufficile http://www.seedoo.it per maggiori informazioni.
 
-* [Come Iniziare](https://github.com/seedoo/seedoo-core/wiki/Come-Iniziare)
+* [Installazione](https://github.com/seedoo/seedoo-core/wiki/Come-Iniziare)
 * [Inizia a Sviluppare](https://github.com/seedoo/seedoo-core/wiki/Inizia-a-Sviluppare)
 * [Bug Tracker](https://github.com/seedoo/seedoo-core/issues)
 * FAQ
