@@ -1,33 +1,33 @@
 ## Configurazione account E-mail
-### Configurare l’alias per il server e-mail
+#### Configurare l’alias per il server e-mail
 1. Creare un alias tramite il menu **_Protocollo->Configurazione->Email/PEC->Alias_**, con i seguenti valori:
 * `Nome dell'alias`: digitare il nome utente della casella e-mail senza il dominio (ad es. se si vuole configurare l’account _nomeutente@dominio_ inserire _nomeutente_)
 * `Modello con alias`: “Utenti”;
 * `Contatta Alias Sicurezza`: “Tutti”;
 * `ID Record Discussione`: "1";
-### Configurare Server in Ingresso
+#### Configurare Server in Ingresso
 1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in ingresso**_  inserendo i campi richiesti, e compilando in particolare i seguenti campi:
 * `Account Shared Mail`: spuntare questa opzione 
 * `Alias account Shared Mail`: selezionare l’alias creato al punto precedente
 2. Testare la connessione tramite l’apposito pulsante e salvare
-### Configurazione Server in uscita
+#### Configurazione Server in uscita
 1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in uscita**_ inserendo i campi richiesti, e compilando in particolare i seguenti campi:
 * `Account Shared Mail`: spuntare questa opzione
 * `Shared Mail Server in ingresso`: selezionare il Server in ingresso creato al punto precedente
 2. Provare la connessione con l’apposito pulsante e Salvare
 
 ## Configurazione account PEC
-### Configurare l’alias per il server PEC
+#### Configurare l’alias per il server PEC
 1. Creare un alias tramite il menu _**Protocollo->Configurazione->Email/PEC->Alias**_, con i seguenti valori:
 * `Nome dell'alias`: digitare il nome utente della casella PEC senza il dominio (ad es. se si vuole configurare l’account _nomeutente@dominio_ inserire _nomeutente_)
 * `Modello con alias`: “Utenti”;
 * `Contatta Alias Sicurezza`: “Partner Autenticati”;
 * `ID Record Discussione`: "1";
-### Configurare il Server in Ingresso
+#### Configurare il Server in Ingresso
 1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in ingresso**_ inserendo i campi richiesti, e compilando in particolare i seguenti campi:
 * `Account PEC`: spuntare questa opzione
 * `Alias account PEC`: selezionare l’alias creato al punto precedente
-### Configurare il Server in uscita
+#### Configurare il Server in uscita
 1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in ingresso**_ inserendo i campi obbligatori, e compilando i seguenti campi:
 * `Account PEC`: spuntare questa opzione
 * `PEC Server in ingresso`: selezionare il Server in ingresso creato al punto precedente
