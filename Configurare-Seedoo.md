@@ -3,8 +3,6 @@
 * `Nome dell’utente`
 * `Indirizzo di posta elettronica`
 * `Autorizzazioni accesso->Seedoo`: indicare un profilo utente fra quelli disponibili (ad es. _Assegnatario - Protocollatore PLUS_)
-* `Account PEC`: selezionare l’account PEC creato in precedenza, per abilitare l'utente all'utilizzo di tale account
-* `Account Email`: selezionare l’account e-mail creato in precedenza, per abilitare l'utente all'utilizzo di tale account
 2. Impostare la password dell’utente tramite il menu contestuale _**Altro->Cambia Password**_ nel form di creazione dell’utente
 
 ## Configurazione uffici
@@ -46,6 +44,8 @@
 * `Nome utente`: inserire il nome utente dell'account
 * `Password`: inserire la password dell'account
 2. Testare la connessione tramite l’apposito pulsante e salvare
+3. Aggiungere, sempre tramite il form del Server in ingresso, nella scheda * `Utenti account Shared Mail`, gli utenti a cui abilitare l'utilizzo dell'account e-mail
+
 #### Configurazione Server in uscita
 1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in uscita**_ inserendo i seguenti campi:
 * `Descrizione`: inserire il nome dell'account, ad es. _nomeutente@dominio_
@@ -76,6 +76,8 @@
 * `Nome utente`: inserire il nome utente dell'account
 * `Password`: inserire la password dell'account
 2. Testare la connessione tramite l’apposito pulsante e salvare
+3. Aggiungere, sempre tramite il form del Server in ingresso, nella scheda * `Utenti account Shared Mail`, gli utenti a cui abilitare l'utilizzo dell'account PEC
+
 #### Configurare il Server in uscita
 1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in ingresso**_ inserendo i seguenti campi:
 * `Descrizione`: inserire il nome dell'account, ad es. _nomeutente@dominio_
