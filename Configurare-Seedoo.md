@@ -1,5 +1,5 @@
 ## Configurazione utenti
-1. Creare gli utenti tramite il menu _**Protocollo->Configurazione->Utente**_, compilando i seguenti valori:
+1. Creare gli utenti tramite il menu _**Protocollo->Configurazione->Utenti**_, compilando i seguenti valori:
 * `Nome dell’utente`
 * `Indirizzo di posta elettronica`
 * `Autorizzazioni accesso->Seedoo`: indicare un profilo utente fra quelli disponibili (ad es. _Assegnatario - Protocollatore PLUS_)
