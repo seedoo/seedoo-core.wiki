@@ -24,7 +24,7 @@
 
 ## Configurazione titolario
 1. Creare le voci di titolario tramite il menu _**Protocollo->Configurazione->Titolario**_, inserendo i seguenti campi:
-* `Tipologia`: selezionare una delle tipologie disponibile
+* `Tipologia`: selezionare una fra le tipologie disponibili
 * `Nome`: inserire il nome della voce di titolario
 
 ## Creazione fascicoli
