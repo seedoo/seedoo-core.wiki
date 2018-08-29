@@ -11,8 +11,8 @@
 * `Tipo di Server`: selezionare "Server IMAP"
 * `Account Shared Mail`: spuntare questa opzione 
 * `Alias account Shared Mail`: selezionare l’alias creato al punto precedente
-* `Nome Server`: inserire il server imap
-* `Porta`: inserire la porta
+* `Nome Server`: inserire il server IMAP
+* `Porta`: inserire il numero della porta del server IMAP
 * `Nome utente`: inserire il nome utente dell'account
 * `Password`: inserire la password dell'account
 2. Testare la connessione tramite l’apposito pulsante e salvare
@@ -22,7 +22,7 @@
 * `Account Shared Mail`: spuntare questa opzione
 * `Shared Mail Server in ingresso`: selezionare il Server in ingresso creato al punto precedente
 * `Server SMTP`: inserire il server SMTP
-* `Porta SMTP`: inserire il numero della porta SMTP
+* `Porta SMTP`: inserire il numero della porta del server SMTP
 * `Sicurezza connessione`: inserire il tipo di connessione
 * `Nome utente`: inserire il nome utente dell'account
 * `Password`: inserire la password dell'account
@@ -41,7 +41,7 @@
 * `Tipo di Server`: selezionare "Server IMAP"
 * `Account PEC`: spuntare questa opzione
 * `Alias account PEC`: selezionare l’alias creato al punto precedente
-* `Nome Server`: inserire il server imap
+* `Nome Server`: inserire il numero della porta del server IMAP
 * `Porta`: inserire la porta
 * `Nome utente`: inserire il nome utente dell'account
 * `Password`: inserire la password dell'account
@@ -52,7 +52,7 @@
 * `Account PEC`: spuntare questa opzione
 * `PEC Server in ingresso`: selezionare il Server in ingresso creato al punto precedente
 * `Server SMTP`: inserire il server SMTP
-* `Porta SMTP`: inserire il numero della porta SMTP
+* `Porta SMTP`: inserire il numero della porta del server SMTP
 * `Sicurezza connessione`: inserire il tipo di connessione
 * `Nome utente`: inserire il nome utente dell'account
 * `Password`: inserire la password dell'account
