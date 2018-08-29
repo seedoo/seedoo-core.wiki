@@ -43,8 +43,8 @@
 * `Nome dell’utente`
 * `Indirizzo di posta elettronica`
 * `Autorizzazioni accesso->Seedoo`: indicare un profilo utente fra quelli disponibili (ad es. _Assegnatario - Protocollatore PLUS_)
-* `Account PEC`: selezionare l’account PEC creato in precedenza
-* `Account Email`: selezionare l’account e-mail creato in precedenza
+* `Account PEC`: selezionare l’account PEC creato in precedenza, per abilitare l'utente all'utilizzo di tale account
+* `Account Email`: selezionare l’account e-mail creato in precedenza, per abilitare l'utente all'utilizzo di tale account
 2. Impostare la password dell’utente tramite il menu contestuale _**Altro->Cambia Password**_ nel form di creazione dell’utente
 
 ## Configurazione dipendenti
