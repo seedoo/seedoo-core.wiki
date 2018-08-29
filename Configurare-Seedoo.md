@@ -6,8 +6,9 @@
 2. Impostare la password dell’utente tramite il menu contestuale _**Altro->Cambia Password**_ nel form di creazione dell’utente
 
 ## Configurazione uffici
-1. Creare gli uffici tramite il menu _**Protocollo->Configurazione->Uffici**_, compilando i campi richiesti, ed in particolare specificando:
-* `AOO di appartenenza dell’Ufficio`: selezionare l’AOO disponibile nel menu a tendina
+1. Creare gli uffici tramite il menu _**Protocollo->Configurazione->Uffici**_, inserendo i seguenti campi:
+* `Nome dipartimento`: indicare il nome dell'ufficio
+* `AOO`: selezionare l’AOO di appartenenza dell’Ufficio, selezionabile dal menù a tendina
 * `Assegnabile in Protocollazione`: spuntare questa opzione
 
 ## Configurazione dipendenti
