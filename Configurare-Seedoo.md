@@ -23,7 +23,9 @@
 3. Aggiungere al Registro Ufficiale i dipendenti creati, tramite la tabella `Dipendenti abilitati`
 
 ## Configurazione titolario
-1. Creare le voci di titolario tramite il menu _**Protocollo->Configurazione->Titolario**_
+1. Creare le voci di titolario tramite il menu _**Protocollo->Configurazione->Titolario**_, inserendo i seguenti campi:
+* `Tipologia`: selezionare una delle tipologie disponibile
+* `Nome`: inserire il nome della voce di titolario
 
 ## Creazione fascicoli
 1. Creare i fascicoli tramite il menu _**Gestione Documentale->Tutti i fascicoli**_
