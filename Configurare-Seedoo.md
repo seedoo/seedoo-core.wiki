@@ -2,7 +2,7 @@
 1. Creare gli utenti tramite il menu _**Protocollo->Configurazione->Utenti**_, compilando i seguenti valori:
 * `Nome dell’utente`
 * `Indirizzo di posta elettronica`
-* `Autorizzazioni accesso->Seedoo`: indicare un profilo utente fra quelli disponibili (ad es. _Assegnatario - Protocollatore PLUS_)
+* `Autorizzazioni accesso->Seedoo`: indicare un profilo utente fra quelli disponibili (ad es. _Assegnatario - Protocollatore _)
 2. Impostare la password dell’utente tramite il menu contestuale _**Altro->Cambia Password**_ nel form di creazione dell’utente
 
 ## Configurazione uffici
