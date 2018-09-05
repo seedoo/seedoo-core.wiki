@@ -5,7 +5,7 @@ La seguente procedura è basata sulla distribuzione GNU/Linux Ubuntu 16.04 amd64
 Aggiungere i seguenti repository ed aggiornare:
 
 ```bash
-sudo add-apt-repository deb http://archive.ubuntu.com/ubuntu bionic main universe restricted multiverse
+sudo add-apt-repository "deb http://archive.ubuntu.com/ubuntu bionic main universe restricted multiverse"
 sudo apt-get update
 ```
 
