@@ -6,7 +6,6 @@ Aggiungere i seguenti repository ed aggiornare:
 
 ```bash
 sudo add-apt-repository "deb http://archive.ubuntu.com/ubuntu bionic main universe restricted multiverse"
-sudo apt-get update
 ```
 
 Installare i seguenti pacchetti:
