@@ -2,6 +2,12 @@ Per il funzionamento dell'applicazione è necessario un ambiente GNU/Linux con d
 La seguente procedura è basata sulla distribuzione GNU/Linux Ubuntu 16.04 amd64.
 
 ## Installazione dipendenze di sistema
+Aggiungere i seguenti repository ed aggiornare:
+
+```bash
+sudo add-apt-repository "deb http://archive.ubuntu.com/ubuntu bionic main universe restricted multiverse"
+sudo apt-get update
+```
 
 Installare i seguenti pacchetti:
 
