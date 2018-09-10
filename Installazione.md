@@ -51,7 +51,7 @@ cd ocb
 git checkout 23f3894f5aa98a062a3361f740e994247b9886d1
 ```
 
-Clonare il repository [web](https://github.com/oca/web.git) contenente alcune moduli e utility indispensabili per il funzionamento di Seedoo ed effettuare il checkout al commit corretto.
+Clonare il repository [web](https://github.com/oca/web.git) contenente alcune moduli e utility indispensabili per il funzionamento di Seedoo ed effettuare il checkout al commit di riferimento.
 
 ```bash
 cd ~/seedoo
