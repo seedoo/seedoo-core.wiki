@@ -23,6 +23,7 @@ Aggiungere tramite il pulsante `Add Content Root` tutte le seguenti directory:
 - `l10n-italy`
 - `web`
 - `ocb`
+- `server-tools`
 
 
 ### Impostazione cartelle sorgenti
