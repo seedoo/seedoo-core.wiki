@@ -1,6 +1,6 @@
 Questa guida ha lo scopo di illustrare gli step necessari per configurare un ambiente completo per lo sviluppo di Seedoo.
 
-Dopo aver installato le dipendenze di sistema indicate nella guida di installazione, occorre eseguire i passi descritti nei paragrafi seguenti.
+Dopo aver installato le dipendenze di sistema indicate nella guida di installazione e scaricato il codice sorgente, occorre eseguire i passi descritti nei paragrafi seguenti.
 
 ## Configurazione progetto su PyCharm
 
@@ -34,6 +34,7 @@ Selezionando le diverse Content Root, impostare le seguenti cartelle come `Sourc
 - `l10n-italy`: root directory
 - `web`: root directory
 - `ocb`: root directory
+- `server-tools`: root directory
 
 Occorre inoltre impostare come `Sources` le root directory di ogni repository aggiuntivo.
 
@@ -52,7 +53,7 @@ Per avviare Seedoo all'interno di PyCharm occorre creare una nuova configurazion
 Impostare come `Script parameters` i seguenti parametri:
 
 ```
---addons-path=ocb/openerp/addons,ocb/addons,web,seedoo-core,l10n-italy
+--addons-path=ocb/openerp/addons,ocb/addons,web,seedoo-core,l10n-italy,server-tools
 --xmlrpc-port=8069
 --db_host=127.0.0.1
 --db_port=5432
@@ -70,3 +71,4 @@ Al termine delle operaizoni all'interno della directory `~/git/seedoo` si trover
 - `l10n-italy`: Odoo italy addons 
 - `web`: Odoo web addons modules 
 - `ocb`: Odoo versione Community
+- `server-tools`: Odoo Server Tools addons modules
