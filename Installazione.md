@@ -48,7 +48,7 @@ Occorre quindi clonare il repository [Odoo Community Backports](https://github.c
 cd ~/seedoo
 git clone -b 8.0 https://github.com/oca/ocb.git
 cd ocb
-git checkout 23f3894f5aa98a062a3361f740e994247b9886d1
+git checkout 087733682d0dee7297b2e645db95943cf2c4e941
 ```
 
 Clonare il repository [web](https://github.com/oca/web.git) contenente alcune moduli e utility indispensabili per il funzionamento di Seedoo ed effettuare il checkout al commit di riferimento.
@@ -57,7 +57,7 @@ Clonare il repository [web](https://github.com/oca/web.git) contenente alcune mo
 cd ~/seedoo
 git clone -b 8.0 https://github.com/oca/web.git
 cd web
-git checkout 75538033a477a7be04a8c1c068530b025d52dbf7
+git checkout 355601ea0bdc1206f55aa2f9395362011a9053c2
 ```
 
 ## Creazione Python virtualenv
