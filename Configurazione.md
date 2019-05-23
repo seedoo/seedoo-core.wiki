@@ -74,7 +74,7 @@
 1. Creare un alias tramite il menu _**Protocollo->Configurazione->Email/PEC->Alias**_, con i seguenti valori:
 * `Nome dell'alias`: digitare il nome utente della casella PEC senza il dominio (ad es. se si vuole configurare l’account _nomeutente@dominio_ inserire _nomeutente_)
 * `Modello con alias`: “Utenti”;
-* `Contatta Alias Sicurezza`: “Partner Autenticati”;
+* `Contatta Alias Sicurezza`: “Tutti”;
 * `ID Record Discussione`: "1";
 #### Configurare il Server in Ingresso
 1. Creare un server tramite il menu _**Protocollo->Configurazione->Email/PEC->Server in ingresso**_ inserendo i seguenti campi:
