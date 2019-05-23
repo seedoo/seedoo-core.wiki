@@ -18,7 +18,8 @@ sudo apt dist-upgrade
 Installare i seguenti pacchetti:
 
 ```bash
-sudo apt install build-essential automake autoconf libtool pkg-config cmake cmake-curses-gui \
+sudo apt install build-essential automake autoconf \
+    libtool pkg-config cmake cmake-curses-gui \
     inkscape texlive-fonts-recommended poppler-utils pv git \
     postgresql postgresql-client poppler-utils default-jre xvfb \
     node-less inkscape texlive-fonts-recommended pandoc \
