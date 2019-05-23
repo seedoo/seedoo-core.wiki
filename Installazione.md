@@ -1,23 +1,54 @@
 La seguente procedura è basata sulla distribuzione GNU/Linux **Ubuntu 18.04 amd64**.
 
 ## Installazione dipendenze di sistema
-Aggiungere i seguenti repository ed aggiornare la lista dei pacchetti:
+
+Configurare i repository, aggiorare le liste pacchetti ed aggiornare il sistema:
 
 ```bash
-sudo add-apt-repository "deb http://archive.ubuntu.com/ubuntu bionic main universe restricted multiverse"
-sudo apt-get update
+sudo add-apt-repository main
+sudo add-apt-repository restricted
+sudo add-apt-repository universe
+sudo add-apt-repository multiverse
+
+sudo apt clean
+sudo apt update
+sudo apt dist-upgrade
 ```
 
 Installare i seguenti pacchetti:
 
 ```bash
-sudo apt-get install wkhtmltopdf node-less inkscape pandoc texlive-fonts-recommended \
-    build-essential automake autoconf libtool pkg-config python-dev python-virtualenv \
-    python-pip python-setuptools libjpeg-dev libgif-dev libpng-dev libpq-dev libxml2-dev \
-    libxslt1-dev libldap2-dev libssl-dev libfreetype6-dev libwebp-dev libdotconf-dev \
-    libsasl2-dev libyaml-dev libtiff5-dev postgresql postgresql-client poppler-utils \
-    default-jre xvfb git
+sudo apt install build-essential automake autoconf libtool pkg-config cmake cmake-curses-gui \
+    inkscape texlive-fonts-recommended poppler-utils pv git \
+    postgresql postgresql-client poppler-utils default-jre xvfb \
+    node-less inkscape texlive-fonts-recommended pandoc \
+    language-pack-it language-pack-en \
+    python python-pip python-setuptools python-dev python-virtualenv \
+    libpng16-16 libpng-dev \
+    libjpeg8 libjpeg8-dev libjpeg-turbo8 libjpeg-turbo8-dev libjpeg-dev \
+    libgif7 libgif-dev \
+    libtiff5 libtiff5-dev libtiff-dev \
+    libssl1.1 libssl-dev \
+    libldap-2.4-2 libldap2-dev \
+    libxml2 libxml2-dev \
+    libxslt1.1 libxslt1-dev \
+    libfreetype6 libfreetype6-dev \
+    libwebp6 libwebp-dev \
+    libdotconf0 libdotconf-dev \
+    libsasl2-2 libsasl2-dev \
+    libyaml-0-2 libyaml-dev \
+    libffi6 libffi-dev \
+    libpq5 libpq-dev
 ```
+
+Installare i tool di sistema:
+
+```bash
+wget https://downloads.wkhtmltopdf.org/0.12/0.12.5/wkhtmltox_0.12.5-1.bionic_amd64.deb
+sudo dpkg -i wkhtmltox_0.12.5-1.bionic_amd64.deb
+sudo apt install -f
+```
+
 ## Download del codice
 
 Creare una cartella e clonare il repository [seedoo-core](https://github.com/seedoo/seedoo-core)
@@ -46,9 +77,9 @@ Occorre quindi clonare il repository [Odoo Community Backports](https://github.c
 
 ```bash
 cd ~/seedoo
-git clone -b 8.0 https://github.com/oca/ocb.git
+git clone -b 8.0 https://github.com/OCA/OCB.git
 cd ocb
-git checkout 087733682d0dee7297b2e645db95943cf2c4e941
+git checkout a9056d4ba520b13c6c5add2f8b1444fe3bb227be
 ```
 
 Clonare il repository [web](https://github.com/oca/web.git) contenente alcune moduli e utility indispensabili per il funzionamento di Seedoo ed effettuare il checkout al commit di riferimento.
@@ -57,7 +88,7 @@ Clonare il repository [web](https://github.com/oca/web.git) contenente alcune mo
 cd ~/seedoo
 git clone -b 8.0 https://github.com/oca/web.git
 cd web
-git checkout 355601ea0bdc1206f55aa2f9395362011a9053c2
+git checkout c55ceba9786666d79eefed09644bccb3d103f2af
 ```
 
 ## Creazione Python virtualenv
@@ -67,8 +98,10 @@ Seedoo è scritto in python e richiede una serie di librerie dedicate. Creare un
 ```bash
 cd ~/seedoo
 virtualenv venv
-./venv/bin/pip install --no-binary :all: -r ocb/requirements.txt 
+./venv/bin/pip install --no-binary :all: -r OCB/requirements.txt
 ./venv/bin/pip install --no-binary :all: -r seedoo-core/requirements.txt
+
+./venv/bin/pip install pyzbar==0.1.7 pyBarcode==0.8b1
 ```
 
 ## Creazione cartella file
@@ -77,6 +110,7 @@ Creare la cartella per il salvataggio dei file binari
 
 ```bash
 mkdir ~/seedoo/data
+mkdir ~/seedoo/log
 ```
 
 ## Creazione utente database PostgreSQL
@@ -86,10 +120,8 @@ Creare un utente PostegreSQL dedicato per Seedoo con i diritti per la creazione 
 Collegarsi al database PostgreSQL come utente amministratore (utente *postgres*) è possibile effetture la creazione dell'utente *seedoo* con la seguente query:
 
 ```bash
-sudo bash
-su - postgres
+sudo su - postgres
 echo "CREATE ROLE seedoo NOSUPERUSER NOCREATEROLE CREATEDB LOGIN INHERIT NOREPLICATION ENCRYPTED PASSWORD 'seedoo';" | psql
-exit
 exit
 ```
 
