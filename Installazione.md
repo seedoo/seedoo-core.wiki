@@ -1,4 +1,4 @@
-La seguente procedura è basata sulla distribuzione GNU/Linux **Ubuntu 18.04 amd64**.
+La seguente procedura è basata sulla distribuzione GNU/Linux **Ubuntu 18.04 amd64 versione Server**.
 
 ## Installazione dipendenze di sistema
 
