@@ -74,7 +74,7 @@ git clone -b 8.0 https://github.com/flosslab/server-tools.git
 ```
 
 Seedoo è un'applicazione basata sul framework [Odoo](https://www.odoo.com/it_IT/) 8.0 (Edizione Community).
-Occorre quindi clonare il repository [Odoo Community Backports](https://github.com/oca/ocb) (branch 8.0) della [Odoo Community Association](https://odoo-community.org/). Successivamente effettuare il checkout del repository al commit di riferimento.
+Occorre quindi clonare il repository [Odoo Community Backports](https://github.com/OCA/OCB) (branch 8.0) della [Odoo Community Association](https://odoo-community.org/). Successivamente effettuare il checkout del repository al commit di riferimento.
 
 ```bash
 cd ~/seedoo
@@ -83,11 +83,11 @@ cd ocb
 git checkout a9056d4ba520b13c6c5add2f8b1444fe3bb227be
 ```
 
-Clonare il repository [web](https://github.com/oca/web.git) contenente alcune moduli e utility indispensabili per il funzionamento di Seedoo ed effettuare il checkout al commit di riferimento.
+Clonare il repository [web](https://github.com/OCA/web.git) contenente alcune moduli e utility indispensabili per il funzionamento di Seedoo ed effettuare il checkout al commit di riferimento.
 
 ```bash
 cd ~/seedoo
-git clone -b 8.0 https://github.com/oca/web.git
+git clone -b 8.0 https://github.com/OCA/web.git
 cd web
 git checkout c55ceba9786666d79eefed09644bccb3d103f2af
 ```
