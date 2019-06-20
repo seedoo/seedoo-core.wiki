@@ -28,15 +28,6 @@
 * `Nome`: inserire il nome della voce di titolario
 * `Padre`: utilizzare questo campo per definire la struttura ad albero del titolario
 
-## Creazione fascicoli
-1. Creare i fascicoli tramite il menu _**Gestione Documentale->Tutti i fascicoli**_
-2. Compilare i campi richiesti:
-* `Rif. Titolario`: specificare la voce di titolario, selezionandola fra quelle disponibili
-* `Codice Fascicolo`: inserire il codice del fascicolo
-* `Oggetto`: inserire l'oggetto del fascicolo
-* `Tipo`: selezionare il tipo di fascicolo
-* `Tipologia`: inserire la tipologia del fascicolo
-
 ## Configurazione account E-mail
 #### Configurare l’alias per il server e-mail
 1. Creare un alias tramite il menu **_Protocollo->Configurazione->Email/PEC->Alias_**, con i seguenti valori:
