@@ -22,7 +22,7 @@ sudo apt install build-essential automake autoconf \
     libtool pkg-config cmake cmake-curses-gui \
     inkscape texlive-fonts-recommended poppler-utils pv git \
     postgresql postgresql-client poppler-utils default-jre xvfb \
-    node-less inkscape texlive-fonts-recommended pandoc \
+    node-less inkscape texlive-fonts-recommended \
     language-pack-it language-pack-en \
     python python-pip python-setuptools python-dev python-virtualenv \
     libpng16-16 libpng-dev \
@@ -42,13 +42,16 @@ sudo apt install build-essential automake autoconf \
     libpq5 libpq-dev
 ```
 
-Installare i tool di sistema:
+Installare i tool `wkhtmltopdf` e `pandoc`:
 
 ```bash
-wget https://downloads.wkhtmltopdf.org/0.12/0.12.5/wkhtmltox_0.12.5-1.bionic_amd64.deb
+wget "https://github.com/wkhtmltopdf/wkhtmltopdf/releases/download/0.12.5/wkhtmltox_0.12.5-1.bionic_amd64.deb"
+wget "https://github.com/jgm/pandoc/releases/download/2.9.1.1/pandoc-2.9.1.1-1-amd64.deb"
 sudo dpkg -i wkhtmltox_0.12.5-1.bionic_amd64.deb
+sudo dpkg -i pandoc-2.9.1.1-1-amd64.deb
 sudo apt install -f
 ```
+
 
 ## Download del codice
 
