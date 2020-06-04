@@ -82,7 +82,7 @@ Occorre quindi clonare il repository [Odoo Community Backports](https://github.c
 ```bash
 cd ~/seedoo
 git clone -b 8.0 https://github.com/OCA/OCB.git
-cd ocb
+cd OCB
 git checkout a9056d4ba520b13c6c5add2f8b1444fe3bb227be
 ```
 
