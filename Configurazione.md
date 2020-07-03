@@ -9,7 +9,7 @@
 1. Creare gli uffici tramite il menu _**Protocollo->Configurazione->Uffici**_, inserendo i seguenti campi:
 * `Nome dipartimento`: indicare il nome dell'ufficio
 * `AOO`: selezionare l’AOO di appartenenza dell’Ufficio, selezionabile dal menù a tendina
-* `Assegnabile in Protocollazione`: spuntare questa opzione
+* `Attivo`: spuntare questa opzione
 
 ## Configurazione dipendenti
 1. Creare i dipendenti tramite il menu _**Protocollo->Configurazione->Dipendenti**_, inserendo i campi seguenti:
