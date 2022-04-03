@@ -67,7 +67,7 @@ Se sono presenti repository aggiuntivi occorre aggiungere le relative directory 
 
 ## Riepilogo
 
-Al termine delle operaizoni all'interno della directory `~/git/seedoo` si troveranno le seguenti cartelle:
+Al termine delle operazioni all'interno della directory `~/git/seedoo` si troveranno le seguenti cartelle:
 
 - `seedoo-core`: Core Modules Seedoo
 - `l10n-italy`: Odoo italy addons 
